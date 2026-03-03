@@ -1,0 +1,13 @@
+node_modules
+.dist
+dist
+npm-debug.log*
+.DS_Store
+.env
+.env.*
+data/
+*.sqlite
+*.db
+.idea/
+.vscode/
+coverage/

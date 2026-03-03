@@ -26,9 +26,6 @@ export const toolsRoutes = (() => {
         prompt,
         n: 1,
         size: '1024x1024',
-        ...(imageUrl && {
-          // DALL-E 3 doesn't support image input; use as reference in prompt if needed
-        }),
       });
       const url = response?.data?.[0]?.url;
       const b64 = response?.data?.[0]?.b64_json;
